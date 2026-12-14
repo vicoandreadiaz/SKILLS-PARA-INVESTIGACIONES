@@ -1,0 +1,22 @@
+# Material bibliográfico protegido por derechos de autor (no subir al remoto)
+FIDIAS ARIAS - CAPITULOS/
+
+# Entornos Python y automatización
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# Temporales de compilación y sistema
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

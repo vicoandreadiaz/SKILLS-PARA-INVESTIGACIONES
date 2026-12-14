@@ -1,0 +1,12 @@
+{
+  "name": "fidias-arias-metodologia",
+  "displayName": "Metodología Fidias Arias (Diseño de Investigación)",
+  "version": "1.0.0",
+  "description": "Sistema metodológico completo basado en Fidias G. Arias para evaluar viabilidad epistemológica, recopilar fuentes ES/EN, operacionalizar variables con esquemas visuales, definir el diseño de investigación y redactar entregables en PDF.",
+  "author": "Repositorio Base de Investigación",
+  "suggestedPrompts": [
+    "Abre el Brief para el Investigador y evalúa si mi idea de investigación es científicamente viable.",
+    "Busca fuentes académicas en español e inglés sobre mi tema y genera las fichas de antecedentes.",
+    "Operacionaliza mis variables, genera los esquemas visuales y redacta el anteproyecto en PDF."
+  ]
+}

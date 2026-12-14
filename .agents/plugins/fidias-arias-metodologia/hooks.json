@@ -1,0 +1,11 @@
+{
+  "fidias-brief-inicial": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./hooks/session_start.mjs",
+        "timeout": 5
+      }
+    ]
+  }
+}
